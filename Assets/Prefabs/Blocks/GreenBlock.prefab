@@ -9,7 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7847126487392596736}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: GreenBlock
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -48,7 +48,7 @@ GameObject:
   - component: {fileID: 461795363108077292}
   - component: {fileID: 3914578688515206474}
   - component: {fileID: 7884619003687273898}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: SingleBlock (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -181,7 +181,7 @@ GameObject:
   - component: {fileID: 8261721721408910625}
   - component: {fileID: 8248346581827569351}
   - component: {fileID: 8361969795824107876}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: SingleBlock (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -314,7 +314,7 @@ GameObject:
   - component: {fileID: 6995091110232010409}
   - component: {fileID: 4352910884444345522}
   - component: {fileID: 225194132865273973}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: SingleBlock (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -447,7 +447,7 @@ GameObject:
   - component: {fileID: 1128597505701040784}
   - component: {fileID: 834551061789897171}
   - component: {fileID: 2569412097896874759}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: SingleBlock
   m_TagString: Untagged
   m_Icon: {fileID: 0}
