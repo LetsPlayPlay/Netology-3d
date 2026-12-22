@@ -150,9 +150,6 @@ namespace Tanks
 		
 		private void ProjectileExplosion(Vector3 point, int damage)
 		{
-			
-			Debug.Log($"ProjectileExplosion: damage={damage}, indicator={_carnageIndicator}", this);
-
 			_carnageIndicator.AddPoints(damage);
 			var fire = _hitEffects.GetElement();
 			fire.transform.position = point;

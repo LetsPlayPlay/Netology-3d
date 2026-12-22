@@ -14,20 +14,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   <Settings>k__BackingField:
   - Mult: 1
-    Text: WOW!
-    Clip: {fileID: 0}
+    Text: WOW!!!
+    Clip: {fileID: 7400000, guid: 11a0debbcdccbfa46a992646c9aa1b00, type: 2}
   - Mult: 2
     Text: Yoooo!
-    Clip: {fileID: 0}
+    Clip: {fileID: 7400000, guid: 42b8a2b8bf824aa469106ac18409cecc, type: 2}
   - Mult: 3
     Text: Goood job!
-    Clip: {fileID: 0}
+    Clip: {fileID: 7400000, guid: ec7b421ebf8f1424a806f9109d00fd7c, type: 2}
   - Mult: 4
     Text: Imposible!
-    Clip: {fileID: 0}
+    Clip: {fileID: 7400000, guid: 4a4d181ce80217b40b04d48ea8e9db5c, type: 2}
   - Mult: 5
     Text: NONONONO!
-    Clip: {fileID: 0}
+    Clip: {fileID: 7400000, guid: 9ad25abb1fd4fcc4da72f9c326a8c3bc, type: 2}
   - Mult: 6
     Text: CARNAGE!
-    Clip: {fileID: 0}
+    Clip: {fileID: 7400000, guid: 39ae206eed5e5924e95fa46f86cf166a, type: 2}
